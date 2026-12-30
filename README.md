@@ -1,5 +1,11 @@
 # Strong long-range connections mark earlier cortical responses beyond surface geometry in humans
 
+[![bioRxiv preprint](https://img.shields.io/badge/bioRxiv-Preprint-B42636)](https://www.biorxiv.org/content/10.64898/2026.12.25.776788v1)
+[![DOI 10.64898/2026.12.25.776788](https://img.shields.io/badge/DOI-10.64898%2F2026.12.25.776788-2367A1)](#citation)
+[![Python 3.8.6](https://img.shields.io/badge/Python-3.8.6-3776AB?logo=python&logoColor=white)](#1-set-up-python)
+[![Cite with BibTeX](https://img.shields.io/badge/Cite-BibTeX-087F68)](citation.bib)
+[![CodeMeta 3.0](https://img.shields.io/badge/CodeMeta-3.0-7452A3)](codemeta.json)
+
 Do strongly connected cortical regions respond earlier, even when they are the same distance apart? These Python scripts test that question using the F-TRACT atlas of cortico-cortical evoked potentials (CCEPs), structural connectivity and cortical surface geometry. They also evaluate predictions at held-out stimulation sites and compare the results with TMS–EEG and 7 T MRI analyses.
 
 **[Read the bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.12.25.776788v1)** · [DOI](https://doi.org/10.64898/2026.12.25.776788) · [BibTeX](citation.bib) · [Run the analyses](#run-the-analyses) · [Check the results](#check-the-results)
