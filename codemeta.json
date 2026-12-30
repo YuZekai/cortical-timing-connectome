@@ -1,0 +1,77 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://github.com/YuZekai/cortical-timing-connectome",
+  "name": "cortical-timing-connectome",
+  "description": "Python scripts for testing whether structural connectivity predicts earlier cortical responses after accounting for distance. The analyses combine intracranial stimulation data, cortical surface geometry and tractography with validation analyses using TMS-EEG and 7 T MRI.",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Zekai",
+      "familyName": "Yu"
+    }
+  ],
+  "codeRepository": "https://github.com/YuZekai/cortical-timing-connectome",
+  "url": "https://github.com/YuZekai/cortical-timing-connectome",
+  "readme": "https://github.com/YuZekai/cortical-timing-connectome/blob/main/README.md",
+  "issueTracker": "https://github.com/YuZekai/cortical-timing-connectome/issues",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.8.6",
+  "softwareRequirements": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "numpy",
+      "softwareVersion": "1.24.3",
+      "url": "https://pypi.org/project/numpy/1.24.3/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "scipy",
+      "softwareVersion": "1.10.1",
+      "url": "https://pypi.org/project/scipy/1.10.1/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "pandas",
+      "softwareVersion": "2.0.3",
+      "url": "https://pypi.org/project/pandas/2.0.3/"
+    }
+  ],
+  "keywords": [
+    "structural connectivity",
+    "cortical response latency",
+    "cortico-cortical evoked potentials",
+    "F-TRACT",
+    "TMS-EEG",
+    "7 T MRI"
+  ],
+  "referencePublication": {
+    "@id": "https://doi.org/10.64898/2026.12.25.776788",
+    "@type": "schema:ScholarlyArticle",
+    "name": "Strong long-range connections mark earlier cortical responses beyond surface geometry in humans",
+    "author": [
+      {
+        "@type": "Person",
+        "givenName": "Zekai",
+        "familyName": "Yu",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Hangzhou Dianzi University"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Alzheimer's Disease Neuroimaging Initiative"
+      }
+    ],
+    "isPartOf": {
+      "@type": "schema:CreativeWork",
+      "name": "bioRxiv"
+    },
+    "schema:creativeWorkStatus": "Preprint",
+    "datePublished": "2026-12-30",
+    "version": "1",
+    "identifier": "https://doi.org/10.64898/2026.12.25.776788",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776788v1"
+  }
+}

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  If you use these analyses, please cite the bioRxiv preprint below.
+  For reproducibility, also report the repository URL and the commit you used.
+type: software
+title: "cortical-timing-connectome"
+authors:
+  - family-names: Yu
+    given-names: Zekai
+repository-code: "https://github.com/YuZekai/cortical-timing-connectome"
+url: "https://github.com/YuZekai/cortical-timing-connectome"
+abstract: >-
+  Python scripts for testing whether structural connectivity predicts earlier
+  cortical responses after accounting for distance. The analyses combine
+  intracranial stimulation data, cortical surface geometry and tractography
+  with validation analyses using TMS-EEG and 7 T MRI.
+keywords:
+  - structural connectivity
+  - cortical response latency
+  - cortico-cortical evoked potentials
+  - F-TRACT
+  - TMS-EEG
+  - 7 T MRI
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Strong long-range connections mark earlier cortical responses beyond surface geometry in humans"
+  authors:
+    - family-names: Yu
+      given-names: Zekai
+      affiliation: "Hangzhou Dianzi University"
+    - name: "Alzheimer's Disease Neuroimaging Initiative"
+  journal: "bioRxiv"
+  year: 2026
+  month: 12
+  date-published: "2026-12-30"
+  version: "1"
+  doi: "10.64898/2026.12.25.776788"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.25.776788v1"
