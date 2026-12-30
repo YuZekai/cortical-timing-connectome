@@ -1,7 +1,7 @@
 # Strong long-range connections mark earlier cortical responses beyond surface geometry in humans
 
 [![bioRxiv preprint](https://img.shields.io/badge/bioRxiv-Preprint-B42636)](https://www.biorxiv.org/content/10.64898/2026.12.25.776788v1)
-[![DOI 10.64898/2026.12.25.776788](https://img.shields.io/badge/DOI-10.64898%2F2026.12.25.776788-2367A1)](#citation)
+[![DOI 10.64898/2026.12.25.776788](https://img.shields.io/badge/DOI-10.64898%2F2026.12.25.776788-2367A1)](https://doi.org/10.64898/2026.12.25.776788)
 [![Python 3.8.6](https://img.shields.io/badge/Python-3.8.6-3776AB?logo=python&logoColor=white)](#1-set-up-python)
 [![Cite with BibTeX](https://img.shields.io/badge/Cite-BibTeX-087F68)](citation.bib)
 [![CodeMeta 3.0](https://img.shields.io/badge/CodeMeta-3.0-7452A3)](codemeta.json)
